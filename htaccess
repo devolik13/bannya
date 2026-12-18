@@ -360,6 +360,36 @@ RewriteRule ^ochakovo/srub-knyazheskiy/$ page383920509.html [NC]
 RewriteRule ^ochakovo/srub-muzhskie-zabavy$ page409239009.html [NC]
 RewriteRule ^ochakovo/srub-muzhskie-zabavy/$ page409239009.html [NC]
 
+RewriteRule ^lobnenskaya-new$ page443619309.html [NC]
+RewriteRule ^lobnenskaya-new/$ page443619309.html [NC]
+
+RewriteRule ^ochakovo/srub-fort$ page449092309.html [NC]
+RewriteRule ^ochakovo/srub-fort/$ page449092309.html [NC]
+
+RewriteRule ^ochakovo/srub-afrika$ page449218409.html [NC]
+RewriteRule ^ochakovo/srub-afrika/$ page449218409.html [NC]
+
+RewriteRule ^ochakovo/srub-russkaya-izba$ page449265509.html [NC]
+RewriteRule ^ochakovo/srub-russkaya-izba/$ page449265509.html [NC]
+
+RewriteRule ^ochakovo/srub-sadko$ page449373809.html [NC]
+RewriteRule ^ochakovo/srub-sadko/$ page449373809.html [NC]
+
+RewriteRule ^ochakovo/srub-sibirskiy$ page449417009.html [NC]
+RewriteRule ^ochakovo/srub-sibirskiy/$ page449417009.html [NC]
+
+RewriteRule ^ochakovo/srub-osenniy$ page449479809.html [NC]
+RewriteRule ^ochakovo/srub-osenniy/$ page449479809.html [NC]
+
+RewriteRule ^ochakovo/srub-letniy$ page449627509.html [NC]
+RewriteRule ^ochakovo/srub-letniy/$ page449627509.html [NC]
+
+RewriteRule ^ochakovo/srub-zimnyaya-skazka$ page449690909.html [NC]
+RewriteRule ^ochakovo/srub-zimnyaya-skazka/$ page449690909.html [NC]
+
+RewriteRule ^ochakovo/srub-vesenniy$ page449743709.html [NC]
+RewriteRule ^ochakovo/srub-vesenniy/$ page449743709.html [NC]
+
 RewriteRule ^landing$ https://banniy-dvor\.ru/ [R=301,NC,L]
 
 RewriteRule ^privacy$ https://banniy-dvor\.ru/ [R=301,NC,L]

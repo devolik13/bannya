@@ -114,6 +114,15 @@
     { "source": "/promotions", "destination": "/page145319956.html" },
     { "source": "/ochakovo/menu-sezonnoe", "destination": "/page278024909.html" },
     { "source": "/ochakovo/srub-knyazheskiy", "destination": "/page383920509.html" },
-    { "source": "/ochakovo/srub-muzhskie-zabavy", "destination": "/page409239009.html" }
+    { "source": "/ochakovo/srub-muzhskie-zabavy", "destination": "/page409239009.html" },
+    { "source": "/ochakovo/srub-fort", "destination": "/page449092309.html" },
+    { "source": "/ochakovo/srub-afrika", "destination": "/page449218409.html" },
+    { "source": "/ochakovo/srub-russkaya-izba", "destination": "/page449265509.html" },
+    { "source": "/ochakovo/srub-sadko", "destination": "/page449373809.html" },
+    { "source": "/ochakovo/srub-sibirskiy", "destination": "/page449417009.html" },
+    { "source": "/ochakovo/srub-osenniy", "destination": "/page449479809.html" },
+    { "source": "/ochakovo/srub-letniy", "destination": "/page449627509.html" },
+    { "source": "/ochakovo/srub-zimnyaya-skazka", "destination": "/page449690909.html" },
+    { "source": "/ochakovo/srub-vesenniy", "destination": "/page449743709.html" }
   ]
 }
