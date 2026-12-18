@@ -56,7 +56,10 @@ for slug, f in zip(args[::2], args[1::2]):
     chk('стр. 3' not in t, 'есть «стр. 3»')
     og = g(r'og:image" content="(.*?)"'); chk(not og.endswith('.svg') and og != '—', f'og:image: {og}')
     im = re.findall(r'<img[^>]*>', n); al = [x for x in im if re.search(r'alt=["\'][^"\']+["\']', x) and 'Top.Mail' not in x]
+    # Галерея Zero Block: подписи лежат в JSON data-field-imgs-value (li_imgalt) и ставятся скриптом Tilda
+    gal = [it for v in re.findall(r'data-field-imgs-value="([^"]*)"', n) for it in json.loads(html.unescape(v))]
+    galt = [it for it in gal if it.get('li_imgalt')]
     vid = re.findall(r'data-videolazy-id="([^"]+)"', n)
     print(f"== {c['name']} ({os.path.basename(f)}, {os.path.getsize(f)//1024} КБ): " + ('ОК' if not bad else f'{len(bad)} замеч.'))
     for b in bad: print('   -', b)
-    print(f'   alt: {len(al)} из {len(im)-1} | видео: {[v.rsplit("/",1)[-1][:60] for v in vid][:2]}')
+    print(f'   подписи в галерее: {len(galt)} из {len(gal)} | alt у статичных картинок (иконки): {len(al)} из {len(im)-1} | видео: {[v.rsplit("/",1)[-1][:60] for v in vid][:2]}')
